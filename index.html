@@ -723,6 +723,8 @@
         <li>US Consumer Confidence | The Conference Board — https://www.conference-board.org/topics/consumer-confidence/</li>
         <li>WMR FX Benchmarks | LSEG FTSE Russell — https://www.lseg.com/en/ftse-russell/benchmarks/wmr-fx-benchmarks</li>
         <li>Liberty Street Economics | Federal Reserve Bank of New York — https://libertystreeteconomics.newyorkfed.org/</li>
+        <li>Producer Price Index News Release | U.S. Bureau of Labor Statistics — https://www.bls.gov/news.release/ppi.nr0.htm</li>
+        <li>KBW Nasdaq Bank Index (BKX) | Nasdaq Global Indexes — https://indexes.nasdaq.com/Index/Overview/BKX</li>
         <li>Job Openings and Labor Turnover Survey | U.S. Bureau of Labor Statistics — https://www.bls.gov/jlt/</li>
         <li>Manufacturing PMI | ISM Report On Business — https://ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/pmi/january</li>
         <li>Inflation (HICP) | Eurostat — https://ec.europa.eu/eurostat/web/hicp</li>
@@ -2892,7 +2894,7 @@
   // 誤った組み合わせは BLANK_BROKEN_WORDS で明示的に除外する。
   // 「年以内」のように、直前の数字（穴埋め候補としては別途除外済み）が
   // ないと意味をなさない語も、同様に BLANK_BROKEN_WORDS で除外する。
-  var BLANK_BROKEN_WORDS = new Set(["将来生","随時付","一時止","追加差","段階上","年以内","規律付","資金繰","手仕舞","SIB","次速報","週間後","会合後"]);
+  var BLANK_BROKEN_WORDS = new Set(["将来生","随時付","一時止","追加差","段階上","年以内","規律付","資金繰","手仕舞","SIB","次速報","週間後","会合後","将来起"]);
 
   function isFollowedByHiragana(def, run){
     var idx = -1;
