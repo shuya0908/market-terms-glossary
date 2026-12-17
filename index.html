@@ -737,6 +737,10 @@
         <li>Brent Crude Futures | Intercontinental Exchange — https://www.theice.com/products/219/Brent-Crude-Futures</li>
         <li>Platts Dated Brent Now Reflects WTI Midland Crude Oil, Completes Inclusion in Brent Complex | S&amp;P Global — https://press.spglobal.com/2023-05-02-Platts-Dated-Brent-Now-Reflects-WTI-Midland-Crude-Oil,-Completes-Inclusion-in-Brent-Complex</li>
         <li>全国銀行個人信用情報センター | 全国銀行協会 — https://www.zenginkyo.or.jp/pcic/</li>
+        <li>PMI releases | S&amp;P Global — https://www.pmi.spglobal.com/public/release/pressreleases</li>
+        <li>Monthly Retail Trade | U.S. Census Bureau — https://www.census.gov/retail/index.html</li>
+        <li>不適正意見等 | 日本取引所グループ — https://www.jpx.co.jp/listing/others/adverse-opinion/</li>
+        <li>特別注意銘柄 | 日本取引所グループ — https://www.jpx.co.jp/equities/listing/measure/</li>
       </ul>
     </details>
   </div>
@@ -2894,7 +2898,7 @@
   // 誤った組み合わせは BLANK_BROKEN_WORDS で明示的に除外する。
   // 「年以内」のように、直前の数字（穴埋め候補としては別途除外済み）が
   // ないと意味をなさない語も、同様に BLANK_BROKEN_WORDS で除外する。
-  var BLANK_BROKEN_WORDS = new Set(["将来生","随時付","一時止","追加差","段階上","年以内","規律付","資金繰","手仕舞","SIB","次速報","週間後","会合後","将来起"]);
+  var BLANK_BROKEN_WORDS = new Set(["将来生","随時付","一時止","追加差","段階上","年以内","規律付","資金繰","手仕舞","SIB","次速報","週間後","会合後","将来起","Global"]);
 
   function isFollowedByHiragana(def, run){
     var idx = -1;
