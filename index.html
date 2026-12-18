@@ -741,6 +741,10 @@
         <li>Monthly Retail Trade | U.S. Census Bureau — https://www.census.gov/retail/index.html</li>
         <li>不適正意見等 | 日本取引所グループ — https://www.jpx.co.jp/listing/others/adverse-opinion/</li>
         <li>特別注意銘柄 | 日本取引所グループ — https://www.jpx.co.jp/equities/listing/measure/</li>
+        <li>法人事業税における外形標準課税 | 総務省 — https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/149767_05.html</li>
+        <li>Import/Export Price Indexes News Release | U.S. Bureau of Labor Statistics — https://www.bls.gov/news.release/ximpim.htm</li>
+        <li>Manufacturing Business Outlook Survey | Federal Reserve Bank of Philadelphia — https://www.philadelphiafed.org/surveys-and-data/regional-economic-analysis/manufacturing-business-outlook-survey</li>
+        <li>Key ECB interest rates | European Central Bank — https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html</li>
       </ul>
     </details>
   </div>
@@ -2854,7 +2858,7 @@
     // Δ（デルタ）付きの略語表記から、正規表現の文字種判定上Δ記号だけが
     // 除かれてしまい、Δ抜きでは意味をなさない断片になってしまう語
     // （例：「ΔEVEやΔNIIといった指標」から「EVE」「NII」だけが抽出される）
-    "EVE","NII",
+    "EVE","NII","STR",
     // 英字＋数字の略語（CET1）から、正規表現の文字種判定上数字だけが
     // 除かれてしまい、数字抜きでは意味をなさない断片になってしまう語
     // （例：「損失吸収力が最も高いCET1と」から「CET」だけが抽出される）
@@ -2898,7 +2902,7 @@
   // 誤った組み合わせは BLANK_BROKEN_WORDS で明示的に除外する。
   // 「年以内」のように、直前の数字（穴埋め候補としては別途除外済み）が
   // ないと意味をなさない語も、同様に BLANK_BROKEN_WORDS で除外する。
-  var BLANK_BROKEN_WORDS = new Set(["将来生","随時付","一時止","追加差","段階上","年以内","規律付","資金繰","手仕舞","SIB","次速報","週間後","会合後","将来起","Global"]);
+  var BLANK_BROKEN_WORDS = new Set(["将来生","随時付","一時止","追加差","段階上","年以内","規律付","資金繰","手仕舞","SIB","次速報","週間後","会合後","将来起","Global","億円超"]);
 
   function isFollowedByHiragana(def, run){
     var idx = -1;
