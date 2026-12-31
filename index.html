@@ -750,6 +750,8 @@
         <li>Manufacturing Business Outlook Survey | Federal Reserve Bank of Philadelphia — https://www.philadelphiafed.org/surveys-and-data/regional-economic-analysis/manufacturing-business-outlook-survey</li>
         <li>Key ECB interest rates | European Central Bank — https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html</li>
         <li>iDeCo（個人型確定拠出年金）| 厚生労働省 — https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/nenkin/kyoshutsu/ideco.html</li>
+        <li>Chicago Business Barometer | ISM-Chicago — https://chicago.ismworld.org/news-publications/reports/research-survey/</li>
+        <li>Weekly Petroleum Status Report | U.S. Energy Information Administration — https://www.eia.gov/petroleum/supply/weekly/</li>
       </ul>
     </details>
   </div>
@@ -2837,6 +2839,7 @@
     "可能性",
     "必要額","増加額","総額","想定外","代表例","変更幅","授受額","元本額","依存度","簡略化",
     "役職員","本契約","両通貨","不適切","高性能","値段順","市場系",
+    "終了後","開始前","休業中","出来事",
     "ルール","カバー","グループ","マイクロ",
     // 「〜的」の修飾語（別の修飾語でも文が成立してしまう）
     "一時的","中心的","中核的","効率的","国際的","基本的","実質的","数値的",
@@ -2907,7 +2910,7 @@
   // 誤った組み合わせは BLANK_BROKEN_WORDS で明示的に除外する。
   // 「年以内」のように、直前の数字（穴埋め候補としては別途除外済み）が
   // ないと意味をなさない語も、同様に BLANK_BROKEN_WORDS で除外する。
-  var BLANK_BROKEN_WORDS = new Set(["将来生","随時付","一時止","追加差","段階上","年以内","規律付","資金繰","手仕舞","SIB","次速報","週間後","会合後","将来起","Global","億円超","月以内","月決算","月下旬"]);
+  var BLANK_BROKEN_WORDS = new Set(["将来生","随時付","一時止","追加差","段階上","年以内","規律付","資金繰","手仕舞","SIB","次速報","週間後","会合後","将来起","Global","億円超","月以内","月決算","月下旬","情報局"]);
 
   function isFollowedByHiragana(def, run){
     var idx = -1;
